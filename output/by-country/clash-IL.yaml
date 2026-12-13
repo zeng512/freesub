@@ -4,26 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+- name: 🇮🇱 IL 01 - xiaohe
   type: vless
-  server: 2.27.243.120
+  server: 3642abt.pl4.hopnode.icu
   port: 443
-  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: germanyhetz.onlineblog.ir
+  reality-opts:
+    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
+  servername: 3642abt.pl4.hopnode.icu
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇮🇱 IL 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇮🇱 IL 01 - xiaohe
 rules:
 - MATCH,PROXIES
