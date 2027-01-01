@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 31.57.98.15
+  servername: None
 - name: 🇳🇬 NG 02 - xiaohe
   type: ss
   server: 31.57.98.9
@@ -50,7 +50,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 31.57.98.15
 proxy-groups:
 - name: PROXIES
   type: select
